@@ -51,7 +51,7 @@ st.markdown(
 @st.cache_resource(show_spinner="Loading the trained model…")
 def load_model_package() -> dict:
     if not MODEL_PATH.exists():
-        raise FileNotFoundError("Model file is missing. Run \`python src/train.py\` first.")
+        raise FileNotFoundError("Model file is missing. Run `python src/train.py` first.")
     with MODEL_PATH.open("rb") as handle:
         return pickle.load(handle)
 
@@ -87,9 +87,9 @@ feature_columns = package["features"]
 
 with st.sidebar:
     st.markdown("### About this demo")
-    st.write("A binary classification model trained to predict \`can_buy\` (1 = can buy, 0 = cannot buy).")
+    st.write("A binary classification model trained to predict `can_buy` (1 = can buy, 0 = cannot buy).")
     st.caption(f"Selected model: **{package.get('model_name', 'Trained classifier')}**")
-    st.caption(f"Model artifact scikit-learn version: \`{package.get('sklearn_version', 'not recorded')}\`")
+    st.caption(f"Model artifact scikit-learn version: `{package.get('sklearn_version', 'not recorded')}`")
     st.divider()
     st.markdown("**Important**")
     st.caption("This is an educational machine-learning demonstration, not financial advice or a credit decision system.")
