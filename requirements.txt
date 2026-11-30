@@ -1,0 +1,9 @@
+# Keep scikit-learn aligned with the serialized model artifact.
+streamlit>=1.40,<2.0
+pandas>=2.2,<3.0
+numpy>=2.0,<3.0
+scikit-learn==1.8.0
+matplotlib>=3.8,<4.0
+seaborn>=0.13,<1.0
+ipywidgets>=8.1,<9.0
+jupyter>=1.0,<2.0
